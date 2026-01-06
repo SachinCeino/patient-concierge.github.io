@@ -1,0 +1,352 @@
+[
+    {
+        "_id": "695c4bfc92ca79fbad4c0ab4",
+        "type": "doctor",
+        "name": "Dr. Augustin Athappilly Kuriakose",
+        "slug": "dr-augustin-athappilly-kuriakose",
+        "category": [
+            "General Medicine"
+        ],
+        "location": {
+            "clinicId": "695c47f592ca79fbad4c0aab",
+            "address": "Kochi, Kerala - 682017",
+            "timezone": "Asia/Kolkata"
+        },
+        "defaultSlotDurationMin": 30,
+        "active": true,
+        "metadata": {
+            "experienceYears": 10,
+            "languages": [
+                "English",
+                "Malayalam"
+            ],
+            "consultationFee": 500,
+            "registrationNumber": "TN-MED-2345606"
+        },
+        "organization": "695c47f592ca79fbad4c0aab",
+        "createdAt": "2025-12-11T11:26:35.199Z",
+        "updatedAt": "2025-12-11T11:26:35.199Z",
+        "__v": 0,
+        "schedules": [
+            {
+                "_id": "695c4d58f1b55e0c401d3f2e",
+                "weeklyTemplate": [
+                    {
+                        "dayOfWeek": 1,
+                        "slots": [
+                            {
+                                "start": "09:00",
+                                "end": "13:00"
+                            },
+                            {
+                                "start": "15:00",
+                                "end": "18:00"
+                            }
+                        ]
+                    },
+                    {
+                        "dayOfWeek": 2,
+                        "slots": [
+                            {
+                                "start": "10:00",
+                                "end": "14:00"
+                            }
+                        ]
+                    },
+                    {
+                        "dayOfWeek": 3,
+                        "slots": [
+                            {
+                                "start": "09:30",
+                                "end": "12:30"
+                            },
+                            {
+                                "start": "14:00",
+                                "end": "17:00"
+                            }
+                        ]
+                    },
+                    {
+                        "dayOfWeek": 4,
+                        "slots": [
+                            {
+                                "start": "09:30",
+                                "end": "12:30"
+                            },
+                            {
+                                "start": "14:00",
+                                "end": "17:00"
+                            }
+                        ]
+                    },
+                    {
+                        "dayOfWeek": 5,
+                        "slots": [
+                            {
+                                "start": "11:00",
+                                "end": "16:00"
+                            }
+                        ]
+                    }
+                ],
+                "exceptions": [
+                    {
+                        "date": "2026-01-17",
+                        "isClosed": true,
+                        "slots": []
+                    },
+                    {
+                        "date": "2026-01-23",
+                        "isClosed": false,
+                        "slots": [
+                            {
+                                "start": "10:00",
+                                "end": "12:00"
+                            }
+                        ]
+                    }
+                ],
+                "slotDurationMin": 30
+            }
+        ],
+        "clinic": [],
+        "slots": [
+            {
+                "date": "2026-01-06T00:00:00.000Z",
+                "slots": [
+                    {
+                        "_id": "695c4dfdf1b55e0c401d3fed",
+                        "start": "2026-01-06T10:00:00.000Z",
+                        "end": "2026-01-06T10:30:00.000Z",
+                        "status": "available",
+                        "date": "2026-01-06T00:00:00.000Z"
+                    },
+                    {
+                        "_id": "695c4dfdf1b55e0c401d3fef",
+                        "start": "2026-01-06T10:30:00.000Z",
+                        "end": "2026-01-06T11:00:00.000Z",
+                        "status": "available",
+                        "date": "2026-01-06T00:00:00.000Z"
+                    },
+                    {
+                        "_id": "695c4dfdf1b55e0c401d3ff1",
+                        "start": "2026-01-06T11:00:00.000Z",
+                        "end": "2026-01-06T11:30:00.000Z",
+                        "status": "available",
+                        "date": "2026-01-06T00:00:00.000Z"
+                    },
+                    {
+                        "_id": "695c4dfdf1b55e0c401d3ff3",
+                        "start": "2026-01-06T11:30:00.000Z",
+                        "end": "2026-01-06T12:00:00.000Z",
+                        "status": "available",
+                        "date": "2026-01-06T00:00:00.000Z"
+                    },
+                    {
+                        "_id": "695c4dfdf1b55e0c401d3ff5",
+                        "start": "2026-01-06T12:00:00.000Z",
+                        "end": "2026-01-06T12:30:00.000Z",
+                        "status": "available",
+                        "date": "2026-01-06T00:00:00.000Z"
+                    },
+                    {
+                        "_id": "695c4dfdf1b55e0c401d3ff7",
+                        "start": "2026-01-06T12:30:00.000Z",
+                        "end": "2026-01-06T13:00:00.000Z",
+                        "status": "available",
+                        "date": "2026-01-06T00:00:00.000Z"
+                    },
+                    {
+                        "_id": "695c4dfdf1b55e0c401d3ff9",
+                        "start": "2026-01-06T13:00:00.000Z",
+                        "end": "2026-01-06T13:30:00.000Z",
+                        "status": "available",
+                        "date": "2026-01-06T00:00:00.000Z"
+                    },
+                    {
+                        "_id": "695c4dfdf1b55e0c401d3ffb",
+                        "start": "2026-01-06T13:30:00.000Z",
+                        "end": "2026-01-06T14:00:00.000Z",
+                        "status": "available",
+                        "date": "2026-01-06T00:00:00.000Z"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "_id": "695c4c5a92ca79fbad4c0ab5",
+        "type": "doctor",
+        "name": "Dr.Jilse George",
+        "slug": "dr-jilse-george",
+        "category": [
+            "General Medicine"
+        ],
+        "location": {
+            "clinicId": "695c47f592ca79fbad4c0aab",
+            "address": "Kochi, Kerala - 682017",
+            "timezone": "Asia/Kolkata"
+        },
+        "defaultSlotDurationMin": 30,
+        "active": true,
+        "metadata": {
+            "experienceYears": 10,
+            "languages": [
+                "English",
+                "Malayalam"
+            ],
+            "consultationFee": 500,
+            "registrationNumber": "TN-MED-2345606"
+        },
+        "organization": "695c47f592ca79fbad4c0aab",
+        "createdAt": "2025-12-11T11:26:35.199Z",
+        "updatedAt": "2025-12-11T11:26:35.199Z",
+        "__v": 0,
+        "schedules": [
+            {
+                "_id": "695c4d65f1b55e0c401d3f30",
+                "weeklyTemplate": [
+                    {
+                        "dayOfWeek": 1,
+                        "slots": [
+                            {
+                                "start": "09:00",
+                                "end": "13:00"
+                            },
+                            {
+                                "start": "15:00",
+                                "end": "18:00"
+                            }
+                        ]
+                    },
+                    {
+                        "dayOfWeek": 2,
+                        "slots": [
+                            {
+                                "start": "10:00",
+                                "end": "14:00"
+                            }
+                        ]
+                    },
+                    {
+                        "dayOfWeek": 3,
+                        "slots": [
+                            {
+                                "start": "09:30",
+                                "end": "12:30"
+                            },
+                            {
+                                "start": "14:00",
+                                "end": "17:00"
+                            }
+                        ]
+                    },
+                    {
+                        "dayOfWeek": 4,
+                        "slots": [
+                            {
+                                "start": "09:30",
+                                "end": "12:30"
+                            },
+                            {
+                                "start": "14:00",
+                                "end": "17:00"
+                            }
+                        ]
+                    },
+                    {
+                        "dayOfWeek": 5,
+                        "slots": [
+                            {
+                                "start": "11:00",
+                                "end": "16:00"
+                            }
+                        ]
+                    }
+                ],
+                "exceptions": [
+                    {
+                        "date": "2026-01-17",
+                        "isClosed": true,
+                        "slots": []
+                    },
+                    {
+                        "date": "2026-01-23",
+                        "isClosed": false,
+                        "slots": [
+                            {
+                                "start": "10:00",
+                                "end": "12:00"
+                            }
+                        ]
+                    }
+                ],
+                "slotDurationMin": 30
+            }
+        ],
+        "clinic": [],
+        "slots": [
+            {
+                "date": "2026-01-06T00:00:00.000Z",
+                "slots": [
+                    {
+                        "_id": "695c4e1ff1b55e0c401d4038",
+                        "start": "2026-01-06T10:00:00.000Z",
+                        "end": "2026-01-06T10:30:00.000Z",
+                        "status": "available",
+                        "date": "2026-01-06T00:00:00.000Z"
+                    },
+                    {
+                        "_id": "695c4e1ff1b55e0c401d403a",
+                        "start": "2026-01-06T10:30:00.000Z",
+                        "end": "2026-01-06T11:00:00.000Z",
+                        "status": "available",
+                        "date": "2026-01-06T00:00:00.000Z"
+                    },
+                    {
+                        "_id": "695c4e1ff1b55e0c401d403c",
+                        "start": "2026-01-06T11:00:00.000Z",
+                        "end": "2026-01-06T11:30:00.000Z",
+                        "status": "available",
+                        "date": "2026-01-06T00:00:00.000Z"
+                    },
+                    {
+                        "_id": "695c4e1ff1b55e0c401d403e",
+                        "start": "2026-01-06T11:30:00.000Z",
+                        "end": "2026-01-06T12:00:00.000Z",
+                        "status": "available",
+                        "date": "2026-01-06T00:00:00.000Z"
+                    },
+                    {
+                        "_id": "695c4e1ff1b55e0c401d4040",
+                        "start": "2026-01-06T12:00:00.000Z",
+                        "end": "2026-01-06T12:30:00.000Z",
+                        "status": "available",
+                        "date": "2026-01-06T00:00:00.000Z"
+                    },
+                    {
+                        "_id": "695c4e1ff1b55e0c401d4042",
+                        "start": "2026-01-06T12:30:00.000Z",
+                        "end": "2026-01-06T13:00:00.000Z",
+                        "status": "available",
+                        "date": "2026-01-06T00:00:00.000Z"
+                    },
+                    {
+                        "_id": "695c4e1ff1b55e0c401d4044",
+                        "start": "2026-01-06T13:00:00.000Z",
+                        "end": "2026-01-06T13:30:00.000Z",
+                        "status": "available",
+                        "date": "2026-01-06T00:00:00.000Z"
+                    },
+                    {
+                        "_id": "695c4e1ff1b55e0c401d4046",
+                        "start": "2026-01-06T13:30:00.000Z",
+                        "end": "2026-01-06T14:00:00.000Z",
+                        "status": "available",
+                        "date": "2026-01-06T00:00:00.000Z"
+                    }
+                ]
+            }
+        ]
+    }
+]
